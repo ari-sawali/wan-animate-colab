@@ -2,7 +2,7 @@
 
 Transfer gerakan dari video referensi ke gambar karakter — fitur ala **Kling Motion Control**, tapi open-source, tanpa kredit, tanpa watermark.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ari-sawali/wan-animate-colab/blob/main/wan_animate_colab.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ari-sawali/wan-animate-colab/blob/master/wan_animate_colab.ipynb)
 
 ## Isi
 - `wan_animate_colab.ipynb` — notebook utama (7 cell: cek GPU → install → download model → start ComfyUI → Gradio UI)
